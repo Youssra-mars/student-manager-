@@ -1,0 +1,3468 @@
+[00:00:01.337] Server  LOG      ✓ Ready in 863ms
+[00:00:04.424] Server  LOG      ○ Compiling / ...
+[00:00:05.781] Server  ERROR    ⨯ ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:05.791] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:05.792] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:05.792] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:05.793] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:07.317] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:07.318] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:07.319] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:07.319] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:07.321] Browser ERROR   uncaughtError: Error: ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.534] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.862] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:19.863] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:19.863] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:19.864] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.865] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.992] Server  ERROR    ⨯ ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:20.013] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:20.014] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:20.015] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:20.015] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.217] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.259] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:20.259] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:20.259] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:20.260] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./Downloads/student manager app/frontend/app/layout.tsx
+
+
+[00:00:20.260] Browser ERROR   uncaughtError: Error: ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:20.447] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.447] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.447] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.447] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.447] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.448] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.448] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.448] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.448] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.448] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.448] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.448] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/button'
+  3 | import { useState, useEffect } from "react"
+  4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 5 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+  8 | import FinanceDashboard from "@/components/finance-dashboard"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { useState } from "react"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Input } from "@/components/ui/input"
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:4:1
+Module not found: Can't resolve '@/components/ui/button'
+  2 |
+  3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+> 4 | import { Button } from "@/components/ui/button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+  7 | export default function TransactionsList({ transactions, onEdit, onDelete }: any) {
+
+Import map: aliased to relative './components/ui/button' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/card'
+  2 |
+  3 | import { useState, useEffect } from "react"
+> 4 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Button } from "@/components/ui/button"
+  6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/budget-manager.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { AlertCircle } from "lucide-react"
+  5 |
+  6 | export default function BudgetManager({ budgets }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/budget-manager.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/finance-dashboard.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import {
+  5 |   PieChart,
+  6 |   Pie,
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/finance-dashboard.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/savings-goals.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { CheckCircle, Target } from "lucide-react"
+  5 |
+  6 | export default function SavingsGoals({ goals }: any) {
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/savings-goals.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transactions-list.tsx:3:1
+Module not found: Can't resolve '@/components/ui/card'
+  1 | "use client"
+  2 |
+> 3 | import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Edit2, Trash2, TrendingUp, TrendingDown } from "lucide-react"
+  6 |
+
+Import map: aliased to relative './components/ui/card' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transactions-list.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:5:1
+Module not found: Can't resolve '@/components/ui/input'
+  3 | import { useState } from "react"
+  4 | import { Button } from "@/components/ui/button"
+> 5 | import { Input } from "@/components/ui/input"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Label } from "@/components/ui/label"
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+
+Import map: aliased to relative './components/ui/input' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:6:1
+Module not found: Can't resolve '@/components/ui/label'
+  4 | import { Button } from "@/components/ui/button"
+  5 | import { Input } from "@/components/ui/input"
+> 6 | import { Label } from "@/components/ui/label"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+  8 | import { AlertCircle, CheckCircle } from "lucide-react"
+  9 |
+
+Import map: aliased to relative './components/ui/label' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/components/transaction-form.tsx:7:1
+Module not found: Can't resolve '@/components/ui/select'
+   5 | import { Input } from "@/components/ui/input"
+   6 | import { Label } from "@/components/ui/label"
+>  7 | import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { AlertCircle, CheckCircle } from "lucide-react"
+   9 |
+  10 | export default function TransactionForm({ transaction, onSuccess }: any) {
+
+Import map: aliased to relative './components/ui/select' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/components/transaction-form.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.856] Browser ERROR   ./Downloads/student manager app/frontend/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/tabs'
+   5 | import { Button } from "@/components/ui/button"
+   6 | import { Plus, TrendingUp, Wallet, Target } from "lucide-react"
+>  7 | import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import FinanceDashboard from "@/components/finance-dashboard"
+   9 | import TransactionForm from "@/components/transaction-form"
+  10 | import TransactionsList from "@/components/transactions-list"
+
+Import map: aliased to relative './components/ui/tabs' inside of [project]/Downloads/student manager app/frontend
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component Browser]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/student manager app/frontend/app/page.tsx [Client Component SSR]
+    ./Downloads/student manager app/frontend/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
